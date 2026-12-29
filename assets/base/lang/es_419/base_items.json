@@ -13,6 +13,7 @@
     "base:copper_wire": "Cable de cobre",
     "base:insulated_wire": "Cable aislado",
     "base:christmas_lights": "Luces de Navidad",
+    "base:rope": "Soga",
     "base:ingot_iron": "Lingote de hierro",
     "base:ingot_gold": "Lingote de oro",
     "base:medkit": "Botiquín",
@@ -77,6 +78,5 @@
     "base:spawn_disk_umbra_eye": "Disco de creación de ojo de Umbra",
     "base:eye_lens": "Cristalino",
     "base:keycard": "Tarjeta de acceso",
-    "base:spawn_disk_hauler": "Disco de creación de transportador",
-    "base:rope": "Soga"
+    "base:spawn_disk_hauler": "Disco de creación de transportador"
 }
